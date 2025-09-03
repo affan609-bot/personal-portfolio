@@ -1,0 +1,185 @@
+    @media (max-width: 768px) {
+      .menu {
+        display: none;
+        flex-direction: column;
+        background-color: #111;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        width: 200px;
+        border-radius: 8px;
+        padding: 10px;
+      }
+
+      #menu-toggle:checked + .menu {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+       @keyframes scroll-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    
+    @media (max-width: 768px) {
+      .about-section {
+        padding: 40px 20px;
+      }
+
+      .about-content {
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .experience-section {
+        padding: 40px 20px;
+      }
+
+      .date {
+        float: none;
+        display: block;
+        margin-top: 5px;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 992px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    @keyframes scroll-left {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    
+    @keyframes scroll-left {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+   
+    @media (max-width: 600px) {
+      .footer-social a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  
+    @media (max-width: 350px) {
+      .contact-section {
+        flex-direction: column;
+      }
+      .divider {
+        display: none;
+      }
+      .contact-left, .contact-right {
+        max-width: 100%;
+      }
+    }
+      @media (max-width: 650px) {
+      .project{
+        padding: 40px;
+      }
+      .project h1 {
+        font-size: 2rem;
+      }
+      .project h2 {
+        font-size: 1.8rem;
+      }
+    }
+
+@media (max-width: 1024px) {
+  .parent {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .parent {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .parent {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    padding: 40px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero h2 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+    align-items: center;
+  }
+
+  .hero h1 {
+    justify-content: center;
+    font-size: 2rem;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 20px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero h2 {
+    font-size: 1.6rem;
+  }
+
+  .hero h1 img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .hero p {
+    font-size: 0.85rem;
+  }
+}
